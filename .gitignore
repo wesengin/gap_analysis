@@ -1,0 +1,25 @@
+# Credenciais e configs locais
+.env
+
+# Artefatos Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Build / distribuições
+*.egg-info/
+dist/
+build/
+
+# Ferramentas/IDE
+.vscode/
+.idea/
+
+# Sistema operacional / diversos
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
